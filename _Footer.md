@@ -1,0 +1,1 @@
+![Console input](https://github.com/Shorojit1997/SingleServerQueingSystem/blob/master/Result.JPG)
